@@ -11,31 +11,11 @@
   body {
     @apply bg-dark-900 text-gray-100;
     cursor: none;
-    transition: background-color 0.3s ease, color 0.3s ease;
   }
-
-  /* Light Mode Styles */
-  html.light body {
-    @apply bg-gray-50 text-gray-900;
-  }
-
-  html.light .bg-dark-900 { background-color: #f9fafb !important; }
-  html.light .bg-dark-800 { background-color: #f3f4f6 !important; }
-  html.light .bg-dark-700 { background-color: #e5e7eb !important; }
-  html.light .text-gray-100 { color: #111827 !important; }
-  html.light .text-gray-300 { color: #374151 !important; }
-  html.light .text-gray-400 { color: #6b7280 !important; }
-  html.light .text-gray-500 { color: #9ca3af !important; }
-  html.light .border-dark-700 { border-color: #e5e7eb !important; }
-  html.light .border-primary-900 { border-color: #bae6fd !important; }
 
   * {
     scrollbar-width: thin;
     scrollbar-color: #0ea5e9 #1e293b;
-  }
-
-  html.light * {
-    scrollbar-color: #0ea5e9 #e5e7eb;
   }
 
   *::-webkit-scrollbar {
@@ -45,10 +25,6 @@
 
   *::-webkit-scrollbar-track {
     background: #1e293b;
-  }
-
-  html.light *::-webkit-scrollbar-track {
-    background: #e5e7eb;
   }
 
   *::-webkit-scrollbar-thumb {

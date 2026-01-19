@@ -5,11 +5,10 @@ import ScrollProgress from './components/ScrollProgress'
 import CustomCursor from './components/CustomCursor'
 import TypewriterEffect from './components/TypewriterEffect'
 import AnimatedCounter from './components/AnimatedCounter'
-import ThemeToggle from './components/ThemeToggle'
-import ProjectShowcase from './components/ProjectShowcase'
 import JourneyTimeline from './components/JourneyTimeline'
 import DraggableSkills from './components/DraggableSkills'
 import BugHuntGame from './components/BugHuntGame'
+import Certifications from './components/Certifications'
 
 const WaveBackground = () => (
   <div className="absolute inset-0 overflow-hidden">
@@ -111,7 +110,6 @@ function App() {
       <LoadingScreen onLoadingComplete={handleLoadingComplete} />
       <CustomCursor />
       <ScrollProgress />
-      <ThemeToggle />
       <div className={`min-h-screen bg-gradient-to-br from-dark-900 via-dark-800 to-dark-900 overflow-hidden transition-opacity duration-500 ${isLoading ? 'opacity-0' : 'opacity-100'}`}>
       <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-dark-900/95 backdrop-blur-md shadow-lg' : 'bg-transparent'}`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -122,9 +120,9 @@ function App() {
               <button onClick={() => scrollToSection('home')} className="hover:text-primary-400 transition-colors">Home</button>
               <button onClick={() => scrollToSection('about')} className="hover:text-primary-400 transition-colors">About</button>
               <button onClick={() => scrollToSection('journey')} className="hover:text-primary-400 transition-colors">Journey</button>
-              <button onClick={() => scrollToSection('projects')} className="hover:text-primary-400 transition-colors">Projects</button>
               <button onClick={() => scrollToSection('experience')} className="hover:text-primary-400 transition-colors">Experience</button>
               <button onClick={() => scrollToSection('skills')} className="hover:text-primary-400 transition-colors">Skills</button>
+              <button onClick={() => scrollToSection('certifications')} className="hover:text-primary-400 transition-colors">Certifications</button>
               <button onClick={() => scrollToSection('contact')} className="hover:text-primary-400 transition-colors">Contact</button>
             </div>
 
@@ -140,9 +138,9 @@ function App() {
               <button onClick={() => scrollToSection('home')} className="block w-full text-left hover:text-primary-400">Home</button>
               <button onClick={() => scrollToSection('about')} className="block w-full text-left hover:text-primary-400">About</button>
               <button onClick={() => scrollToSection('journey')} className="block w-full text-left hover:text-primary-400">Journey</button>
-              <button onClick={() => scrollToSection('projects')} className="block w-full text-left hover:text-primary-400">Projects</button>
               <button onClick={() => scrollToSection('experience')} className="block w-full text-left hover:text-primary-400">Experience</button>
               <button onClick={() => scrollToSection('skills')} className="block w-full text-left hover:text-primary-400">Skills</button>
+              <button onClick={() => scrollToSection('certifications')} className="block w-full text-left hover:text-primary-400">Certifications</button>
               <button onClick={() => scrollToSection('contact')} className="block w-full text-left hover:text-primary-400">Contact</button>
             </div>
           </div>
@@ -303,19 +301,6 @@ function App() {
             <span className="text-gradient">My Journey</span>
           </h2>
           <JourneyTimeline />
-        </div>
-      </section>
-
-      <section id="projects" className="py-20 bg-dark-800/50 relative overflow-hidden">
-        <FloatingParticles />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <h2 className="text-4xl font-bold text-center mb-4 animate-fade-in">
-            <span className="text-gradient">Featured Projects</span>
-          </h2>
-          <p className="text-center text-gray-400 mb-16 animate-fade-in-up animation-delay-200">
-            Real-world QA projects and automation frameworks I've built
-          </p>
-          <ProjectShowcase />
         </div>
       </section>
 
@@ -497,6 +482,19 @@ function App() {
             Think you can spot bugs? Try the interactive Bug Hunt Challenge!
           </p>
           <BugHuntGame />
+        </div>
+      </section>
+
+      <section id="certifications" className="py-20 bg-dark-800/50 relative overflow-hidden">
+        <WaveBackground />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <h2 className="text-4xl font-bold text-center mb-4 animate-fade-in">
+            <span className="text-gradient">Certifications & Achievements</span>
+          </h2>
+          <p className="text-center text-gray-400 mb-16">
+            Professional certifications that validate my expertise in QA and testing
+          </p>
+          <Certifications />
         </div>
       </section>
 
